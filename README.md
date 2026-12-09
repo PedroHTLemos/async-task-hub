@@ -49,6 +49,7 @@ API de upload com processamento assíncrono de imagens, construída com **FastAP
 - [CI](#ci)
 - [Estrutura do projeto](#estrutura-do-projeto)
 - [Próximos passos](#próximos-passos)
+- [Licença](#licença)
 
 ## Arquitetura
 
@@ -581,3 +582,7 @@ Estas ainda não foram feitas:
 - Endpoint de readiness que verifica o PostgreSQL e o Redis. O `/health` atual só confirma que o processo responde.
 - Container rodando sem root.
 - README em inglês.
+
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
